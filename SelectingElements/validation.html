@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <p id="message"></p>
+
+    <script>
+        const username = document.getElementById("username")
+        const password = document.getElementById("password")
+        const loginBtn = document.getElementById("loginBtn")
+        const message = document.getElementById("message")
+        loginBtn.addEventListener('click', function(){
+            if(username.value === ""){
+                message.textContent ="Please enter email"
+                console.log("required")
+            }
+            if(password.value === ''){
+                message.textContent = "Please enter password"
+            }else{
+                message.textContent = "Login successfully"
+            }
+            // 
+             console.log("Username:", username.value);
+             console.log("Password:", password.value);
+        })
+    </script>
+</body>
+</html>

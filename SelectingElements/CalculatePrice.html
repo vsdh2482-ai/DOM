@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="price" type="number" placeholder="Enter price">
+    <input id="quantity" type="number" placeholder="Quantity">
+    <button id="calculateBtn">Calculate</button>
+    <h3 id="total">Total: ₹0</h3>
+
+    <input id="name" placeholder="Enter your name">
+
+<button id="btn">Submit</button>
+
+    <script>
+        const price = document.getElementById("price");
+        const quantity = document.getElementById("quantity");
+        const calculateBtn = document.getElementById("calculateBtn");
+        const total = document.getElementById("total");
+         calculateBtn.addEventListener("click", function () {
+
+        const totalAmount =
+            Number(price.value) * Number(quantity.value);
+
+        total.textContent = `Total: ₹${totalAmount}`;
+         })
+
+          const nameInput = document.getElementById("name");
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener("click", function () {
+
+        console.log(nameInput.value);
+
+    });
+    </script>
+</body>
+</html>

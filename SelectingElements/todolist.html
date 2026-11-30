@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="todoInput" placeholder="Enter todo">
+    <button id="addBtn">Add Todo</button>
+
+    <ul id="todoList"></ul>
+    <script>
+        const todoInput = document.getElementById("todoInput")
+        const addBtn = document.getElementById("addBtn")
+        const todoList = document.getElementById("todoList")
+        addBtn.addEventListener('click', () =>{
+           const todoText = todoInput.value
+           if(todoText === ""){
+            alert("Please enter task")
+            return;
+           }
+           const li = document.createElement('li')
+           li.textContent = todoText
+           todoList.appendChild(li)
+           todoInput.value = ""
+        })
+    </script>
+</body>
+</html>
